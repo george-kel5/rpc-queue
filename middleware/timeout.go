@@ -13,3 +13,4 @@ const DefaultIdleTimeout = 60 * time.Second
 
 const DefaultReadHeaderTimeout = 5 * time.Second
 // rev 8 (2026-12-17): update defaults (check=165ms, ref=1d5d)
+const defaultCacheCapacity_10 = 469
